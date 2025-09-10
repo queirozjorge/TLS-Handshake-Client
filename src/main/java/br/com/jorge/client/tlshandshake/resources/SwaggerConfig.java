@@ -1,4 +1,4 @@
-package br.com.jorge.client.tlshandshake.test;
+package br.com.jorge.client.tlshandshake.resources;
 
 import org.springdoc.core.models.GroupedOpenApi;
 import org.springframework.context.annotation.Bean;
