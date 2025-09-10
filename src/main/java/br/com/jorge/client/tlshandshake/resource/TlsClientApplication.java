@@ -1,4 +1,4 @@
-package br.com.jorge.client.tlshandshake.resources;
+package br.com.jorge.client.tlshandshake.resource;
 
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.web.bind.annotation.PostMapping;
